@@ -38,6 +38,7 @@ fn usage() -> ! {
     eprintln!("  set-locale <locale>");
     eprintln!("  set-timezone <timezone>");
     eprintln!("  show-config");
+    eprintln!("  export-fstab           print fstab for configured disks");
     eprintln!("  save");
     eprintln!("  load");
     eprintln!("  path");
@@ -127,7 +128,9 @@ fn main() {
             }
             "set-bootloader" => {
                 if args.len() != 2 {
-                    return Err("usage: sigmaos-installer-config set-bootloader <bootloader>".into());
+                    return Err(
+                        "usage: sigmaos-installer-config set-bootloader <bootloader>".into(),
+                    );
                 }
                 installer
                     .set_bootloader(Bootloader::parse(&args[1])?)
@@ -177,6 +180,12 @@ fn main() {
             }
             "show-config" => {
                 println!("{}", installer.config_display());
+            }
+            "export-fstab" => {
+                let cfg = installer
+                    .get_config()
+                    .ok_or("no configuration loaded — run init-config first")?;
+                print!("{}", cfg.to_fstab());
             }
             "save" => {
                 save(&installer)?;
