@@ -1,6 +1,6 @@
 ---
 name: sigmaos-installer-config-maintenance
-description: Maintain SigmaOS-installer-config (system): Maintain SigmaOS-installer-config implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-installer-config (system): Maintain SigmaOS-installer-config implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-installer-config Maintenance & Parity Skill
