@@ -45,8 +45,16 @@ Use this skill whenever modifying `SigmaOS-installer-config` code, tests, manife
 ### 3.2 Component-Specific Rules
 
 ### Component-Specific Rules
-<Add domain-specific rules for this component's area of operation.>
-
+- Own the canonical preseed-equivalent schema: debconf-style question/answer
+  pairs shared by `SigmaOS-live-installer` and the d-i `preseed.cfg`
+  generator in `SigmaOS-ISO` (`config/includes.installer/`).
+- Config must be declarative and deterministic: locale, partitioning
+  layout, user, package set, LUKS2 policy; no secrets in config files —
+  passphrases via env/secret manager only.
+- Validate every schema change with unit tests; keep field names stable
+  once shipped in an ISO release.
+- Mirror Debian preseed semantics (`d-i` question names) where the mapping
+  is 1:1 so the d-i preseed can be generated mechanically.
 
 ### 3.3 Build & Test Commands
 
