@@ -44,17 +44,15 @@ Use this skill whenever modifying `SigmaOS-installer-config` code, tests, manife
 
 ### 3.2 Component-Specific Rules
 
-### Component-Specific Rules
-- Own the canonical preseed-equivalent schema: debconf-style question/answer
-  pairs shared by `SigmaOS-live-installer` and the d-i `preseed.cfg`
-  generator in `SigmaOS-ISO` (`config/includes.installer/`).
-- Config must be declarative and deterministic: locale, partitioning
-  layout, user, package set, LUKS2 policy; no secrets in config files —
-  passphrases via env/secret manager only.
-- Validate every schema change with unit tests; keep field names stable
-  once shipped in an ISO release.
-- Mirror Debian preseed semantics (`d-i` question names) where the mapping
-  is 1:1 so the d-i preseed can be generated mechanically.
+### Debian-Specific Rules
+- **deb822 Compliance:** Preserve field ordering and continuation-line folding (space/tab) in `.sources` and control files; synthesize MD5sum/SHA1/SHA256/Size checksums cleanly.
+- **dpkg Parity:** Maintain differential test parity with dpkg 1.22 / apt 2.x; never use `SKIP` checksums in PKGBUILDs — replace with real `sha256sums`.
+- **Reproducible Builds:** Record SOURCE_DATE_EPOCH, snapshot.debian.org timestamps, and dpkg-query/apt-cache policy manifests; eliminate timestamp nondeterminism in ar/tar/squashfs/xorriso outputs.
+- **Rootfs Bootstrap:** Support cross-architecture rootfs bootstrapping via qemu-*-static user-mode staging when host != target architecture.
+- **debconf Protocol:** Implement frontend/backend wire protocol, selections store, question database; support template expansion and gettext.
+- **Clean-Room Packaging:** Build .deb packages in clean chroots (sbuild/pbuilder/mmdebstrap); mandatory lintian, piuparts, autopkgtest gates.
+- **Signed Archives:** Use signed-by keyrings; never use deprecated apt-key; manage trixie-sigmaos via reprepro/aptly with GPG-signed InRelease.
+- **Installer Parity:** Support declarative unattended preseed, automatic UEFI+BIOS detection, LUKS2 encryption, guided/manual partitioning; destructive ops default to --dry-run.
 
 ### 3.3 Build & Test Commands
 
