@@ -57,6 +57,22 @@ Architectural and reliability patterns inspired by mature open-source components
 
 - [ ] Maintain `cargo test` / CI green status and keep `COMPONENT.toml` & `wiki/` synced with fleet changes.
 
+### 4.1a Debian-Edition Readiness (Debian/Mint-inspired gates)
+
+This component owns installer configuration — on the Debian edition it is
+the schema/config layer for unattended installs:
+
+- [ ] Define the canonical preseed-equivalent schema (debconf-style
+      question/answer pairs) consumed by both the SigmaOS installer
+      (`SigmaOS-live-installer`) and the d-i preseed generator in
+      `SigmaOS-ISO` (`config/includes.installer/preseed.cfg`).
+- [ ] Support declarative unattended install config: user, locale,
+      partitioning layout, package set, LUKS2 passphrase policy.
+- [ ] Keep config validation deterministic and test-covered (no network,
+      no secrets in config files — passphrase via env/secret manager only).
+- [ ] Document the Debian/Mint install-flow mapping (d-i steps ->
+      SigmaOS installer steps) in `wiki/` for agent onboarding.
+
 ### 4.2 Architecture & Feature Roadmap (Package Management, Build Systems & ISO/Installer)
 
 1. Implement atomic, lockfile-guarded transactions with pre/post-transaction hooks and rollback snapshots (pacman/Nix pattern).
