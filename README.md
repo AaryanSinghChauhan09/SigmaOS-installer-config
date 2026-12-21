@@ -44,5 +44,5 @@ sigmaos-installer-config save
 ## See Also
 
 - [SigmaOS-pacman](https://github.com/AaryanSinghChauhan09/SigmaOS-pacman)
-- [SigmaOS-sigmaos-repo-add](https://github.com/AaryanSinghChauhan09/SigmaOS-sigmaos-repo-add)
-- [SigmaOS-installer](https://github.com/AaryanSinghChauhan09/SigmaOS-installer)
+- [SigmaOS-sigmaos-repo-add](https://github.com/AaryanSinghChauhan09/SigmaOS-repo-add)
+- [SigmaOS-installer](https://github.com/AaryanSinghChauhan09/SigmaOS-live-installer)
