@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~1044 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: regenerate agent skill with installer/debian domain rules (2026-12-20)
+- **Last commit:** docs: fix broken See-Also links to nonexistent repos (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
