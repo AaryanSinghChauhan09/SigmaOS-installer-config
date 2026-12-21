@@ -2,3 +2,6 @@ name = "SigmaOS-installer-config"
 description = "SigmaOS installer configuration and orchestration"
 version = "0.1.0"
 license = "GPL-3.0-or-later"
+
+[maturity]
+status = "implemented"
