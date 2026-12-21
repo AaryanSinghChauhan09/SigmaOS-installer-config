@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-installer-config
 - **Description:** SigmaOS installer configuration and orchestration
-- **Implementation:** Rust crate — 2 source file(s), ~1044 LOC
+- **Implementation:** Rust — 2 source file(s), ~1044 LOC + 1 shell script(s), ~42 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** docs: fix broken See-Also links to nonexistent repos (2026-12-21)
+- **Last commit:** docs(skill): fill maintenance status from STATUS.md + README touch-ups (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status
