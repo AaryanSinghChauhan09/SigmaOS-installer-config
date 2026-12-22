@@ -6,7 +6,7 @@ SigmaOS installer configuration and orchestration
 
 SigmaOS-installer-config is a SigmaOS component. 
 
-**Provides:** (none declared)
+**Provides:** `installer-config`, `sigmaos-installer-config`
 
 **Depends on:** (none)
 
