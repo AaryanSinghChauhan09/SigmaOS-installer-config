@@ -1,10 +1,10 @@
 # SigmaOS-installer-config Component Wiki
 
-SigmaOS installer configuration and orchestration
+Installation configuration and orchestration for SigmaOS — hostname, user, disk, network, bootloader, desktop environment, and package selection
 
 ## Overview
 
-SigmaOS-installer-config is a SigmaOS component. 
+Installation configuration and orchestration for SigmaOS — hostname, user, disk, network, bootloader, desktop environment, and package selection . 
 
 **Provides:** `installer-config`, `sigmaos-installer-config`
 

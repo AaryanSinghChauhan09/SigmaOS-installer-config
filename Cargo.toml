@@ -3,7 +3,7 @@ name = "SigmaOS-installer-config"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS installer"
+description = "Installation configuration and orchestration for SigmaOS — hostname, user, disk, network, bootloader, desktop environment, and package selection"
 
 [dependencies]
 serde = { version = "1", features = ["derive"] }

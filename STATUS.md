@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS installer
+- **Description:** Installation configuration and orchestration for SigmaOS — hostname, user, disk, network, bootloader, desktop environment, and package selection
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-installer-config` · Version `0.1.0` · Kind `-installer-config` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
