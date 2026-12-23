@@ -9,4 +9,4 @@ provides = ["installer-config", "sigmaos-installer-config"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
