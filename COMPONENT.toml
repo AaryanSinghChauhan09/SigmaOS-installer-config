@@ -1,5 +1,6 @@
+[component]
 name = "SigmaOS-installer-config"
-description = "Installation configuration and orchestration for SigmaOS — hostname, user, disk, network, bootloader, desktop environment, and package selection"
+description = "Installation configuration and orchestration for SigmaOS \u2014 hostname, user, disk, network, bootloader, desktop environment, and package selection"
 version = "0.1.0"
 license = "GPL-3.0-or-later"
 
