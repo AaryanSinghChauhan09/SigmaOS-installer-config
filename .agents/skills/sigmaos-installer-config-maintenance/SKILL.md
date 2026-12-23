@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-installer-config` code, tests, manife
 | **Language** | unknown |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Not declared in COMPONENT.toml |
-| **Provides** | None declared |
+| **Provides** | "installer-config", "sigmaos-installer-config" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
